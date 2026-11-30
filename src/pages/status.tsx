@@ -128,17 +128,18 @@ function Status() {
               <summary><h3>How uptime is checked</h3></summary>
               <div className="project-section-body">
                 <p>
-                  Every 30 minutes, GitHub runs the same tests a release has to pass against the live site. Each
-                  result is one block in the strip below. A short outage between two checks won't show up.
+                  Every 30 minutes, GitHub runs the same tests on the live site that every release has to pass. Each
+                  block in the strip below is one of those checks, so if the site goes down for a few minutes between
+                  two of them, it won't show up here.
                 </p>
                 <p>
-                  The site starts each check itself: a timer on its Cloudflare Worker asks GitHub to run the tests.
-                  I used GitHub's own timer at first, but it skipped most of the runs.
+                  The site kicks off each check itself. A timer on the Cloudflare Worker asks GitHub to run the
+                  tests. I started out with GitHub's built-in scheduler, but it skipped most of the runs.
                 </p>
                 <p>
-                  The tests run on GitHub on purpose. If the site checked itself, the check would go down with it.
-                  And if Cloudflare is down and can't start them, GitHub's timer still runs them about once an hour
-                  as a backup.
+                  I keep the tests on GitHub on purpose, because a site checking on itself would go down along with
+                  it. If Cloudflare is down and can't start a check, GitHub's own scheduler still runs one about once
+                  an hour as a backup.
                 </p>
               </div>
             </details>

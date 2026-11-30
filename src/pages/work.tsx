@@ -141,9 +141,9 @@ function Work() {
         <div className="projects">
           <Project kicker="Personal project · 2026" name="jodev.co.za" tagline="This site. A pixel art portfolio I designed and built from scratch.">
             <p>
-              I wanted a portfolio that felt like mine, so I built it from the ground up around my pixel art logo: the
-              design, the front end, the small backend behind it, the tests and the deploys. It's small, but every part
-              is built the way I'd build it for production.
+              I wanted to make a little portfolio site to reflect how I work, so I put together this site with a pixel
+              art theme. I had fun adding some cool features, like integrating the Strava API to show my running stats
+              live!
             </p>
             <ul className="tags" aria-label="Built with">
               {tech.map((t) => <li key={t} className="panel">{t}</li>)}

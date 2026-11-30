@@ -83,9 +83,9 @@ function About() {
                 technician. I get to build the software and help the people who use it.
               </p>
               <p>
-                Doing both shows me where real users get stuck, so I build interfaces that are easy to use.
-                I also love finding practical ways to automate the boring parts. When I'm not at a keyboard,
-                I'm probably out running.
+                I like working on both the technical side and the user side of things, because it helps me build
+                software that actually makes sense to people. I'm also always looking for ways to automate repetitive
+                tasks and make things a little more efficient. Outside of work, I spend most of my time running.
               </p>
             </div>
           </div>
